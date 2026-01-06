@@ -1,4 +1,4 @@
-# Propaganda Signals in LLMs — Code & Data Companion
+# Propaganda Signals in LLMs — Code & Data
 
 This repository contains the **data**, **prompt templates**, and **evaluation pipeline** used to measure *perspectival divergence* in LLM outputs for the Russia–Ukraine information ecosystem (RU-POV vs UA-POV), as described in our ACL short paper.
 
